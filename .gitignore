@@ -1,0 +1,7 @@
+# Public repository allowlist. Review any new file before allowing it here.
+*
+!/.gitignore
+!/README.md
+!/zed/
+!/zed/settings.json
+!/zed/keymap.json
